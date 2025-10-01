@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name" : "Tomato",
+        "description" : "A Fresh New Tomato On Sale!",
+        "price" : 0.99,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/1200x/45/7e/42/457e42a2cd13d8dcdd1f836e1f040ab9.jpg"
+    },
+    {
+        "id": 2,
+        "name" : "Red Onion",
+        "description" : "A Fresh New Red Onion On Sale!",
+        "price" : 1.99,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/1200x/ab/61/55/ab6155007d7e69effa0bff13c78c61b6.jpg"
+    },
+    {
+        "id": 3,
+        "name" : "Carrots",
+        "description" : "A Fresh New Carrots On Sale!",
+        "price" : 2.99,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/736x/95/b9/e9/95b9e9d3036944f0c755b38fd05f4ec9.jpg"
+    },
+    {
+        "id": 4,
+        "name" : "WaterMelon",
+        "description" : "A Fresh New WaterMelon On Sale!",
+        "price" : 4.99,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/1200x/df/8b/8a/df8b8a50f08a0e8cdfe3bea2abb40f9e.jpg"
+    },
+    {
+        "id": 5,
+        "name" : "Cucumber",
+        "description" : "A Fresh New Cucumber On Sale!",
+        "price" : 1.49,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/736x/1f/1b/98/1f1b981a9f6c4550399772f7490e9367.jpg"
+    },
+    {
+        "id": 6,
+        "name" : "Cabbage",
+        "description" : "A Fresh New Cabbage On Sale!",
+        "price" : 1.29,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/736x/99/f8/f0/99f8f070731b4525631bb49de3477c0f.jpg"
+    }
+]

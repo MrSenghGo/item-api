@@ -46,5 +46,21 @@
         "price" : 1.29,
         "category" : "Vegetable",
         "image" :"https://i.pinimg.com/736x/99/f8/f0/99f8f070731b4525631bb49de3477c0f.jpg"
+    },
+    {
+        "id" : 7,
+        "name" : "Potato",
+        "description" : "A Fresh New Potato On Sale!",
+        "price" : 0.79,
+        "category" : "Vegetable",
+        "image" : "https://i.pinimg.com/736x/c3/f2/02/c3f202546a7c434ad3a54b399526ec4d.jpg"
+    },
+    {
+        "id": 8,
+        "name" : "Broccoli",
+        "description" : "A Fresh New Broccoli On Sale!",
+        "price" : 2.49,
+        "category" : "Vegetable",
+        "image" :"https://i.pinimg.com/736x/83/9a/ef/839aefdd04ca38a62914e95c7e5c7fa1.jpg"
     }
 ]
